@@ -14,6 +14,7 @@ from pathlib import Path
 USERNAME = os.environ.get("GITHUB_USERNAME", "gouriinanda")
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "assets" / "readme-activity.svg"
 
+EXCLUDED_LANGUAGES = {"typescript"}
 BAR_PALETTE = ["#1f4fff", "#5276ff", "#e8e8e8", "#8a8a8a", "#444444", "#262626"]
 
 
@@ -87,6 +88,8 @@ def fetch_via_graphql(username: str, token: str) -> dict:
     for node in repos_data["nodes"]:
         for edge in node["languages"]["edges"]:
             name = edge["node"]["name"]
+            if name.lower() in EXCLUDED_LANGUAGES:
+                continue
             lang_bytes[name] = lang_bytes.get(name, 0) + int(edge["size"])
 
     return {
@@ -114,6 +117,8 @@ def fetch_via_public(username: str) -> dict:
         if langs_url:
             langs = json.loads(_http_request(langs_url))
             for name, size in langs.items():
+                if name.lower() in EXCLUDED_LANGUAGES:
+                    continue
                 lang_bytes[name] = lang_bytes.get(name, 0) + int(size)
 
     contrib_html = _http_request(f"https://github.com/users/{username}/contributions")

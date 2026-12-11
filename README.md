@@ -1,13 +1,7 @@
 <div align="center">
 
 <!-- HERO -->
-<img src="./assets/hero.svg" alt="Animated stardust sky" width="100%">
-
-<h2>Gouri Nanda K G</h2>
-
-<p>
-  I enjoy learning new things, exploring technology and building projects along the way.
-</p>
+<img src="./assets/hero.svg" alt="Animated stardust sky" width="100%"><img src="./assets/readme-intro.svg" alt="Gouri Nanda K G — I enjoy learning new things, exploring technology and building projects along the way." width="100%">
 
 <br>
 
