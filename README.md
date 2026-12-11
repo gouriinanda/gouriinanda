@@ -14,29 +14,12 @@
 <!-- TECH STACK -->
 <img src="./assets/readme-stack.svg" alt="Tech stack: Python, C++, Java, HTML, CSS, JavaScript, Flask, Spring Boot, MERN, Git, GitHub and VSCode" width="100%">
 
-<br><br>
+<br>
 
 <!-- GITHUB ACTIVITY -->
-<p>
-  <code>STATUS / GITHUB ACTIVITY</code>
-</p>
+<img src="./assets/readme-activity.svg" alt="GitHub activity: contributions, repositories, stars, streak, and top languages" width="100%">
 
-<br>
-
-</div>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=gouriinanda&show_icons=true&bg_color=000000&title_color=ffffff&text_color=8a8a8a&icon_color=1f4fff&border_color=1a1a1a&hide_rank=true" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gouriinanda&layout=compact&bg_color=000000&title_color=ffffff&text_color=8a8a8a&border_color=1a1a1a" alt="Most used languages">
-</p>
-
-<p align="center">
-  <img height="150" src="https://streak-stats.demolab.com?user=gouriinanda&background=000000&border=1a1a1a&stroke=1a1a1a&ring=1f4fff&fire=1f4fff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=8a8a8a&dates=555555" alt="GitHub contribution streak">
-</p>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <!-- SOCIAL LINKS -->
 <a href="https://github.com/gouriinanda"><img src="./assets/btn-github.svg" alt="GitHub" height="32"></a>
