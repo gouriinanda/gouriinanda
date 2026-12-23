@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" role="img" aria-labelledby="title desc">
   <title id="title">Gouri's GitHub activity</title>
-  <desc id="desc">GitHub activity summary for @gouriinanda: 89 contributions, 15 repositories, 0 stars, longest streak 3 days.</desc>
+  <desc id="desc">GitHub activity summary for @gouriinanda: 92 contributions, 16 repositories, 0 stars, longest streak 3 days.</desc>
   <defs>
     <clipPath id="lang-bar">
       <rect x="260" y="238" width="880" height="4" rx="2"/>
@@ -19,20 +19,20 @@
     <text x="1140" y="75" text-anchor="end" font-size="11" letter-spacing="2" fill="#666">GITHUB · @GOURIINANDA</text>
 
     <text x="60" y="125" font-size="13" letter-spacing="1.6" fill="#666">STATS</text>
-    <text x="260" y="125" font-size="17" fill="#e8e8e8"><tspan fill="#ffffff" font-weight="600">89</tspan> <tspan fill="#8a8a8a" font-size="14">Contributions</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">15</tspan> <tspan fill="#8a8a8a" font-size="14">Repositories</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">0</tspan> <tspan fill="#8a8a8a" font-size="14">Stars</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">25</tspan> <tspan fill="#8a8a8a" font-size="14">Active Days</tspan></text>
+    <text x="260" y="125" font-size="17" fill="#e8e8e8"><tspan fill="#ffffff" font-weight="600">92</tspan> <tspan fill="#8a8a8a" font-size="14">Contributions</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">16</tspan> <tspan fill="#8a8a8a" font-size="14">Repositories</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">0</tspan> <tspan fill="#8a8a8a" font-size="14">Stars</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">26</tspan> <tspan fill="#8a8a8a" font-size="14">Active Days</tspan></text>
 
     <text x="60" y="173" font-size="13" letter-spacing="1.6" fill="#666">STREAK</text>
-    <text x="260" y="173" font-size="17" fill="#e8e8e8"><tspan fill="#8a8a8a" font-size="14">Current</tspan> <tspan fill="#ffffff" font-weight="600">0 days</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#8a8a8a" font-size="14">Longest</tspan> <tspan fill="#ffffff" font-weight="600">3 days</tspan> <tspan fill="#8a8a8a" font-size="14">(Jun 16 – Jun 18, 2026)</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">89</tspan> <tspan fill="#8a8a8a" font-size="14">Last Year</tspan></text>
+    <text x="260" y="173" font-size="17" fill="#e8e8e8"><tspan fill="#8a8a8a" font-size="14">Current</tspan> <tspan fill="#ffffff" font-weight="600">1 day</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#8a8a8a" font-size="14">Longest</tspan> <tspan fill="#ffffff" font-weight="600">3 days</tspan> <tspan fill="#8a8a8a" font-size="14">(Jun 16 – Jun 18, 2026)</tspan> <tspan fill="#1f4fff">·</tspan> <tspan fill="#ffffff" font-weight="600">92</tspan> <tspan fill="#8a8a8a" font-size="14">Last Year</tspan></text>
 
     <text x="60" y="221" font-size="13" letter-spacing="1.6" fill="#666">TOP LANGS</text>
-    <text x="260" y="221" font-size="16" fill="#e8e8e8">JavaScript <tspan fill="#8a8a8a" font-size="13">45.6%</tspan> <tspan fill="#1f4fff">·</tspan> CSS <tspan fill="#8a8a8a" font-size="13">23.5%</tspan> <tspan fill="#1f4fff">·</tspan> HTML <tspan fill="#8a8a8a" font-size="13">14.5%</tspan> <tspan fill="#1f4fff">·</tspan> MATLAB <tspan fill="#8a8a8a" font-size="13">10.0%</tspan> <tspan fill="#1f4fff">·</tspan> Python <tspan fill="#8a8a8a" font-size="13">6.4%</tspan></text>
+    <text x="260" y="221" font-size="16" fill="#e8e8e8">JavaScript <tspan fill="#8a8a8a" font-size="13">48.3%</tspan> <tspan fill="#1f4fff">·</tspan> CSS <tspan fill="#8a8a8a" font-size="13">23.0%</tspan> <tspan fill="#1f4fff">·</tspan> HTML <tspan fill="#8a8a8a" font-size="13">13.7%</tspan> <tspan fill="#1f4fff">·</tspan> MATLAB <tspan fill="#8a8a8a" font-size="13">9.2%</tspan> <tspan fill="#1f4fff">·</tspan> Python <tspan fill="#8a8a8a" font-size="13">5.9%</tspan></text>
 
     <g clip-path="url(#lang-bar)">
-      <rect x="260.00" y="238" width="401.56" height="4" fill="#1f4fff"/>
-      <rect x="661.56" y="238" width="207.18" height="4" fill="#5276ff"/>
-      <rect x="868.74" y="238" width="127.18" height="4" fill="#e8e8e8"/>
-      <rect x="995.92" y="238" width="88.03" height="4" fill="#8a8a8a"/>
-      <rect x="1083.95" y="238" width="56.05" height="4" fill="#444444"/>
+      <rect x="260.00" y="238" width="424.61" height="4" fill="#1f4fff"/>
+      <rect x="684.61" y="238" width="202.11" height="4" fill="#5276ff"/>
+      <rect x="886.72" y="238" width="120.39" height="4" fill="#e8e8e8"/>
+      <rect x="1007.11" y="238" width="81.20" height="4" fill="#8a8a8a"/>
+      <rect x="1088.31" y="238" width="51.70" height="4" fill="#444444"/>
     </g>
 
     <text x="60" y="277" font-size="10" letter-spacing="1.7" fill="#555">ROLLING 365-DAY WINDOW</text>
